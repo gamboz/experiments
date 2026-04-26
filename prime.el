@@ -9,8 +9,7 @@
 (defun primep (n)
   "Return non-nil if N is prime."
   (cond
-   ((eq 1 n) t)
-   ((eq 2 n) t)
+   ((< 4 n) t)
    ((eq 0 (% n 2)) nil)
    (t
     (catch 'found
