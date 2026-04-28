@@ -26,5 +26,3 @@
 
 (provide 'prime)
 ;;; prime.el ends here
-
-(primep 121)
